@@ -42,7 +42,7 @@
   <a href="https://instagram.com/nobre.rds" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
   </a>
-  <a href = "mailto:lucasfilbeto@gmail.com">
+  <a href = "mailto:lucsrodrinobre@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
   </a>
   <a href="https://www.linkedin.com/in/lucsnobre" target="_blank">
