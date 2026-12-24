@@ -4,7 +4,7 @@
   Sou um desenvolvedor Full Stack formado como Técnico em Desenvolvimento de Sistemas.
 </div>
 <div align="center" style="padding-bottom: 20px;">
-  Seja bem-vindo ao meu Github! 🪷
+  Seja bem-vindo ao meu Github! 
 </div>
 <br>
 <div align="center">
